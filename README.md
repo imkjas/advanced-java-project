@@ -1,0 +1,2 @@
+# Advanced Java Activity
+A Java application that reads and writes data to a file while managing table-like content. The program can initialize from an existing file or create one if none exists, then display and manipulate the data through features like search, edit, add row, sort, print, reset, and exit. All modifications are persisted in the file, supporting uneven table structures and handling errors gracefully.
